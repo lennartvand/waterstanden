@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-04T04:30:49.491Z",
+  "bijgewerkt": "2026-12-04T17:24:31.030Z",
   "eenheid": "cm",
   "uur": "UTC",
   "peilschalen": {
@@ -13,7 +13,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     },
     "NIJMEGEN": {
       "sleutel": "nijmegen",
@@ -25,7 +25,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     },
     "MAXAU": {
       "sleutel": "maxau",
@@ -35,7 +35,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     },
     "KAUB": {
       "sleutel": "kaub",
@@ -45,7 +45,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     },
     "KÖLN": {
       "sleutel": "koeln",
@@ -55,7 +55,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     },
     "DUISBURG-RUHRORT": {
       "sleutel": "duisburg-ruhrort",
@@ -65,7 +65,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     },
     "WESEL": {
       "sleutel": "wesel",
@@ -75,7 +75,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     },
     "WESTSLUIS": {
       "sleutel": "westsluis",
@@ -83,14 +83,14 @@
       "bron": "afgeleid uit Nijmegen Waal",
       "nul": "diepte (cm)",
       "verschil": 247,
-      "kalibratiedagen": 23,
-      "spreiding": 88,
+      "kalibratiedagen": 24,
+      "spreiding": 92,
       "jaren": [
         2024,
         2025,
         2026
       ],
-      "laatste": "2026-12-04T04"
+      "laatste": "2026-12-04T17"
     }
   },
   "dieptes": {
@@ -101,76 +101,73 @@
       "dag": "2026-12-04",
       "vakken": {
         "Waal": {
-          "Spijk - Woudrichem": 320
-        },
-        "Overig": {
-          "Uitvaartdiepte Oostsluis Weurt": 230
+          "Spijk - Woudrichem": 295
         },
         "Nederrijn-Lek": {
-          "Pannerdensche Kop - IJsselkop": 320,
-          "IJsselkop - Driel": 315,
+          "Pannerdensche Kop - IJsselkop": 310,
+          "IJsselkop - Driel": 300,
           "Driel - Heteren": 285,
-          "Heteren - A'dam-Rijnkanaal": 330,
-          "A'dam-Rijnkanaal - Hagestein": 300
+          "Heteren - A'dam-Rijnkanaal": 315,
+          "A'dam-Rijnkanaal - Hagestein": 310
         },
         "IJssel": {
-          "IJsselkop - Twenthekanaal": 290,
-          "Twenthekanaal - Zwolle-IJsselkanaal": 300,
-          "Zwolle-IJsselkanaal - Ketelmeer": 300
+          "IJsselkop - Twenthekanaal": 285,
+          "Twenthekanaal - Zwolle-IJsselkanaal": 290,
+          "Zwolle-IJsselkanaal - Ketelmeer": 295
         }
       },
-      "westsluis": 360,
+      "westsluis": 340,
       "verwachtingen": {
         "Oestrich": {
-          "04-12": 105,
-          "05-12": 98,
-          "06-12": 91,
-          "07-12": 86
+          "05-12": 102,
+          "06-12": 96,
+          "07-12": 89,
+          "08-12": 85
         },
         "Kaub": {
-          "04-12": 103,
-          "05-12": 96,
-          "06-12": 89,
-          "07-12": 83
+          "05-12": 100,
+          "06-12": 94,
+          "07-12": 87,
+          "08-12": 82
         },
         "Koblenz": {
-          "04-12": 117,
-          "05-12": 118,
-          "06-12": 108,
-          "07-12": 97
+          "05-12": 106,
+          "06-12": 98,
+          "07-12": 90,
+          "08-12": 84
         },
         "Keulen": {
-          "04-12": 176,
-          "05-12": 177,
-          "06-12": 173,
-          "07-12": 161
+          "05-12": 169,
+          "06-12": 162,
+          "07-12": 156,
+          "08-12": 150
         },
         "Dusseldorf": {
-          "04-12": 134,
-          "05-12": 131,
-          "06-12": 131,
-          "07-12": 122
+          "05-12": 127,
+          "06-12": 120,
+          "07-12": 112,
+          "08-12": 107
         },
         "Ruhrort": {
-          "04-12": 271,
-          "05-12": 267,
-          "06-12": 268,
-          "07-12": 261
+          "05-12": 264,
+          "06-12": 256,
+          "07-12": 248,
+          "08-12": 241
         },
         "Emmerich": {
-          "04-12": 116,
-          "05-12": 108,
-          "06-12": 106,
-          "07-12": 105
+          "05-12": 107,
+          "06-12": 104,
+          "07-12": 100,
+          "08-12": 95
         },
         "Lobith": {
-          "04-12": 780,
           "05-12": 770,
           "06-12": 760,
-          "07-12": 745
+          "07-12": 750,
+          "08-12": 740
         }
       },
-      "tijd": "14:32"
+      "tijd": "14:15"
     }
   }
 }
