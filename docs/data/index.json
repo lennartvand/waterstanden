@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-14T19:35:45.318Z",
+  "bijgewerkt": "2026-12-15T05:39:23.086Z",
   "eenheid": "cm",
   "uur": "UTC",
   "peilschalen": {
@@ -13,7 +13,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     },
     "NIJMEGEN": {
       "sleutel": "nijmegen",
@@ -25,7 +25,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     },
     "MAXAU": {
       "sleutel": "maxau",
@@ -35,7 +35,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     },
     "KAUB": {
       "sleutel": "kaub",
@@ -45,7 +45,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     },
     "KÖLN": {
       "sleutel": "koeln",
@@ -55,7 +55,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     },
     "DUISBURG-RUHRORT": {
       "sleutel": "duisburg-ruhrort",
@@ -65,7 +65,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     },
     "WESEL": {
       "sleutel": "wesel",
@@ -75,7 +75,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     },
     "WESTSLUIS": {
       "sleutel": "westsluis",
@@ -90,7 +90,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-14T19"
+      "laatste": "2026-12-15T05"
     }
   },
   "dieptes": {
@@ -98,7 +98,7 @@
       2026
     ],
     "laatste": {
-      "dag": "2026-12-14",
+      "dag": "2026-12-15",
       "vakken": {
         "Waal": {
           "Spijk - Woudrichem": 300
