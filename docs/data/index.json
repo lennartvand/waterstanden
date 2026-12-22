@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-22T10:27:16.647Z",
+  "bijgewerkt": "2026-12-22T16:08:56.296Z",
   "eenheid": "cm",
   "uur": "UTC",
   "peilschalen": {
@@ -13,7 +13,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T15"
     },
     "NIJMEGEN": {
       "sleutel": "nijmegen",
@@ -25,7 +25,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T15"
     },
     "MAXAU": {
       "sleutel": "maxau",
@@ -35,7 +35,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T16"
     },
     "KAUB": {
       "sleutel": "kaub",
@@ -45,7 +45,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T16"
     },
     "KÖLN": {
       "sleutel": "koeln",
@@ -55,7 +55,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T16"
     },
     "DUISBURG-RUHRORT": {
       "sleutel": "duisburg-ruhrort",
@@ -65,7 +65,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T16"
     },
     "WESEL": {
       "sleutel": "wesel",
@@ -75,7 +75,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T16"
     },
     "WESTSLUIS": {
       "sleutel": "westsluis",
@@ -90,7 +90,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-22T10"
+      "laatste": "2026-12-22T15"
     }
   },
   "dieptes": {
@@ -163,7 +163,7 @@
           "26-12": 860
         }
       },
-      "tijd": "08:40"
+      "tijd": "13:40"
     }
   }
 }
