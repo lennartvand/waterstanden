@@ -1,6 +1,6 @@
 # Waterstanden
 
-Openbare waterstanden voor de **Reizenregistratie** (binnenvaart), elke nacht automatisch bijgewerkt.
+Openbare waterstanden voor de **Reizenregistratie** (binnenvaart), elk uur automatisch bijgewerkt.
 
 | Peilschaal | Bron | Meetpunt | Nul |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Rijkswaterstaat beantwoordt geen verzoeken vanuit een webbrowser (er wordt geen
 `Access-Control-Allow-Origin` meegestuurd, zie
 [Rijkswaterstaat/WaterWebservices#30](https://github.com/Rijkswaterstaat/WaterWebservices/issues/30)).
 De Reizenregistratie is een losse webpagina zonder server, dus die kan de gegevens
-niet zelf ophalen. Deze repository haalt ze daarom één keer per nacht op
+niet zelf ophalen. Deze repository haalt ze daarom elk uur op
 (GitHub Actions) en publiceert ze via GitHub Pages, dat browsers wél toelaat.
 
 Er gaan geen reisgegevens naar deze repository: alleen openbare
@@ -39,7 +39,8 @@ Webadres: `https://<gebruiker>.github.io/waterstanden/data/index.json`
 
 ## Bijwerken
 
-- Automatisch: elke nacht om 03:23 UTC, en om 08:43 UTC voor de dieptes van die ochtend (`.github/workflows/bijwerken.yml`).
+- Automatisch: elk uur (`.github/workflows/bijwerken.yml`). GitHub kan een ronde later starten of overslaan.
+- GitHub zet geplande taken uit na 60 dagen zonder commits. De taak bewaart zelf dagelijks nieuwe cijfers als commit, dus dat speelt alleen als hij lang stilstaat. Weer aanzetten: **Actions** → **Waterstanden bijwerken** → **Enable workflow**.
 - Handmatig: tabblad **Actions** → **Waterstanden bijwerken** → **Run workflow**.
 - De eerste keer wordt alles vanaf 1 januari 2024 opgehaald; daarna alleen het laatste stuk.
 

@@ -1,5 +1,5 @@
 // =============================================================
-// Waterstanden bijwerken — draait dagelijks als GitHub Action
+// Waterstanden bijwerken — draait elk uur als GitHub Action
 // =============================================================
 // Haalt waterstanden op bij Rijkswaterstaat (Lith beneden sluis, Nijmegen
 // Waal) en Pegelonline (Maxau, Kaub, Köln, Duisburg-Ruhrort, Wesel) en
@@ -282,6 +282,10 @@ try {
   const d = leesDieptes(await teletekst720());
   if (Object.keys(d.vakken).length || d.westsluis !== null) {
     const nuLokaal = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Amsterdam' }));
+    // Vóór de ochtendverversing staat de pagina van gisteren er nog: een tijd die
+    // later is dan nu, hoort bij de dag ervoor.
+    const [uur, minuut] = String(d.tijd || '00:00').split(':').map(Number);
+    if (uur * 60 + minuut > nuLokaal.getHours() * 60 + nuLokaal.getMinutes()) nuLokaal.setDate(nuLokaal.getDate() - 1);
     const dag = `${nuLokaal.getFullYear()}-${String(nuLokaal.getMonth() + 1).padStart(2, '0')}-${String(nuLokaal.getDate()).padStart(2, '0')}`;
     const bestand = join(DATA, 'dieptes', `${dag.slice(0, 4)}.json`);
     let jaar = {};
