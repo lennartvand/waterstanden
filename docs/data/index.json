@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-22T16:08:56.296Z",
+  "bijgewerkt": "2026-12-23T10:23:09.029Z",
   "eenheid": "cm",
   "uur": "UTC",
   "peilschalen": {
@@ -13,7 +13,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-22T15"
+      "laatste": "2026-12-23T10"
     },
     "NIJMEGEN": {
       "sleutel": "nijmegen",
@@ -25,7 +25,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-22T15"
+      "laatste": "2026-12-23T10"
     },
     "MAXAU": {
       "sleutel": "maxau",
@@ -35,7 +35,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T16"
+      "laatste": "2026-12-23T10"
     },
     "KAUB": {
       "sleutel": "kaub",
@@ -45,7 +45,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T16"
+      "laatste": "2026-12-23T10"
     },
     "KÖLN": {
       "sleutel": "koeln",
@@ -55,7 +55,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T16"
+      "laatste": "2026-12-23T10"
     },
     "DUISBURG-RUHRORT": {
       "sleutel": "duisburg-ruhrort",
@@ -65,7 +65,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T16"
+      "laatste": "2026-12-23T10"
     },
     "WESEL": {
       "sleutel": "wesel",
@@ -75,7 +75,7 @@
       "jaren": [
         2026
       ],
-      "laatste": "2026-12-22T16"
+      "laatste": "2026-12-23T10"
     },
     "WESTSLUIS": {
       "sleutel": "westsluis",
@@ -90,7 +90,7 @@
         2025,
         2026
       ],
-      "laatste": "2026-12-22T15"
+      "laatste": "2026-12-23T10"
     }
   },
   "dieptes": {
@@ -98,72 +98,30 @@
       2026
     ],
     "laatste": {
-      "dag": "2026-12-22",
+      "dag": "2026-12-23",
       "vakken": {
         "Waal": {
-          "Spijk - Woudrichem": 350
+          "Spijk - Woudrichem": 340
         },
         "Overig": {
-          "Uitvaartdiepte Oostsluis Weurt": 285
+          "Uitvaartdiepte Oostsluis Weurt": 275
         },
         "Nederrijn-Lek": {
-          "Driel - Heteren": 280,
+          "IJsselkop - Driel": 350,
           "Heteren - A'dam-Rijnkanaal": 325,
           "A'dam-Rijnkanaal - Hagestein": 320
         }
       },
-      "westsluis": 370,
+      "westsluis": null,
       "verwachtingen": {
-        "Oestrich": {
-          "23-12": 146,
-          "24-12": 141,
-          "25-12": 138,
-          "26-12": 151
-        },
-        "Kaub": {
-          "23-12": 151,
-          "24-12": 146,
-          "25-12": 139,
-          "26-12": 154
-        },
-        "Koblenz": {
-          "23-12": 164,
-          "24-12": 163,
-          "25-12": 160,
-          "26-12": 169
-        },
-        "Keulen": {
-          "23-12": 231,
-          "24-12": 232,
-          "25-12": 248,
-          "26-12": 246
-        },
-        "Dusseldorf": {
-          "23-12": 185,
-          "24-12": 184,
-          "25-12": 202,
-          "26-12": 203
-        },
-        "Ruhrort": {
-          "23-12": 326,
-          "24-12": 321,
-          "25-12": 348,
-          "26-12": 360
-        },
-        "Emmerich": {
-          "23-12": 173,
-          "24-12": 167,
-          "25-12": 168,
-          "26-12": 194
-        },
         "Lobith": {
-          "23-12": 850,
-          "24-12": 845,
-          "25-12": 840,
-          "26-12": 860
+          "24-12": 835,
+          "25-12": 835,
+          "26-12": 850,
+          "27-12": 860
         }
       },
-      "tijd": "13:40"
+      "tijd": "09:02"
     }
   }
 }
