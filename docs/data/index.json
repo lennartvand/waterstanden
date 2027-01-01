@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2027-01-01T08:25:07.315Z",
+  "bijgewerkt": "2027-01-01T17:28:25.157Z",
   "eenheid": "cm",
   "uur": "UTC",
   "peilschalen": {
@@ -14,7 +14,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     },
     "NIJMEGEN": {
       "sleutel": "nijmegen",
@@ -27,7 +27,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     },
     "MAXAU": {
       "sleutel": "maxau",
@@ -38,7 +38,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     },
     "KAUB": {
       "sleutel": "kaub",
@@ -49,7 +49,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     },
     "KÖLN": {
       "sleutel": "koeln",
@@ -60,7 +60,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     },
     "DUISBURG-RUHRORT": {
       "sleutel": "duisburg-ruhrort",
@@ -71,7 +71,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     },
     "WESEL": {
       "sleutel": "wesel",
@@ -82,7 +82,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     },
     "WESTSLUIS": {
       "sleutel": "westsluis",
@@ -98,7 +98,7 @@
         2026,
         2027
       ],
-      "laatste": "2027-01-01T08"
+      "laatste": "2027-01-01T17"
     }
   },
   "dieptes": {
@@ -113,7 +113,8 @@
           "Spijk - Woudrichem": 380
         },
         "Overig": {
-          "Uitvaartdiepte Oostsluis Weurt": 320
+          "Uitvaartdiepte Oostsluis Weurt": 320,
+          "Maas op pagina": 724
         },
         "Nederrijn-Lek": {
           "Driel - Heteren": 295,
@@ -170,9 +171,12 @@
           "03-01": 980,
           "04-01": 1030,
           "05-01": 1080
+        },
+        "Uitvaartdiepte Oostsluis Weurt": {
+          "02-01": 340
         }
       },
-      "tijd": "09:05"
+      "tijd": "15:02"
     }
   }
 }
