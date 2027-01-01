@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-31T18:49:12.440Z",
+  "bijgewerkt": "2027-01-01T00:41:24.045Z",
   "eenheid": "cm",
   "uur": "UTC",
   "peilschalen": {
@@ -11,9 +11,10 @@
       "jaren": [
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     },
     "NIJMEGEN": {
       "sleutel": "nijmegen",
@@ -23,9 +24,10 @@
       "jaren": [
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     },
     "MAXAU": {
       "sleutel": "maxau",
@@ -33,9 +35,10 @@
       "bron": "pegelonline",
       "nul": "PNP",
       "jaren": [
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     },
     "KAUB": {
       "sleutel": "kaub",
@@ -43,9 +46,10 @@
       "bron": "pegelonline",
       "nul": "PNP",
       "jaren": [
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     },
     "KÖLN": {
       "sleutel": "koeln",
@@ -53,9 +57,10 @@
       "bron": "pegelonline",
       "nul": "PNP",
       "jaren": [
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     },
     "DUISBURG-RUHRORT": {
       "sleutel": "duisburg-ruhrort",
@@ -63,9 +68,10 @@
       "bron": "pegelonline",
       "nul": "PNP",
       "jaren": [
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     },
     "WESEL": {
       "sleutel": "wesel",
@@ -73,9 +79,10 @@
       "bron": "pegelonline",
       "nul": "PNP",
       "jaren": [
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     },
     "WESTSLUIS": {
       "sleutel": "westsluis",
@@ -88,9 +95,10 @@
       "jaren": [
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
-      "laatste": "2026-12-31T18"
+      "laatste": "2027-01-01T00"
     }
   },
   "dieptes": {
